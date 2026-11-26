@@ -1,0 +1,6 @@
+*.db
+build/
+dist/
+*.exe
+*.obj
+.vs/
